@@ -4,7 +4,7 @@
 
 </div>
 
-### 👋 Hey, I'm Achxearon
+### Hey, I'm Achxearon
 
 Second-year Industrial Technology student building software from the interface to the server, with AI tools in my workflow. Most of my time goes into web development and Linux, with a side of cybersecurity, game dev and visual design.
 
